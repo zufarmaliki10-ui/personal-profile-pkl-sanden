@@ -16,21 +16,21 @@
             <span class="nav-icon"><i class="bi bi-speedometer2" aria-hidden="true"></i></span>
             <span class="nav-text">Dashboard</span>
         </a>
-        <a class="nav-link active" href="index.php?page=about" aria-current="page">
-            <span class="nav-icon"><i class="bi bi-speedometer2" aria-hidden="true"></i></span>
-            <span class="nav-text">About</span>
-        </a>
         <a class="nav-link active" href="index.php?page=hero" aria-current="page">
             <span class="nav-icon"><i class="bi bi-speedometer2" aria-hidden="true"></i></span>
             <span class="nav-text">Hero</span>
         </a>
-        <a class="nav-link active" href="" aria-current="page">
+        <a class="nav-link active" href="index.php?page=about" aria-current="page">
             <span class="nav-icon"><i class="bi bi-speedometer2" aria-hidden="true"></i></span>
-            <span class="nav-text">Dashboard</span>
+            <span class="nav-text">About</span>
         </a>
-        <a class="nav-link active" href="" aria-current="page">
+        <a class="nav-link active" href="index.php?page=portfolio" aria-current="page">
             <span class="nav-icon"><i class="bi bi-speedometer2" aria-hidden="true"></i></span>
-            <span class="nav-text">Dashboard</span>
+            <span class="nav-text">Portfolio</span>
+        </a>
+        <a class="nav-link active" href="index.php?page=contact" aria-current="page">
+            <span class="nav-icon"><i class="bi bi-speedometer2" aria-hidden="true"></i></span>
+            <span class="nav-text">Contact</span>
         </a>
     </nav>
 

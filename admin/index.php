@@ -30,10 +30,23 @@
                     case 'about':
                         include 'pages/about/about.php';
                         break;
+                    case 'about-tambah':
+                        include 'pages/about/tambah.php';
+                        break;
 
                     // Hero Page
                     case 'hero':
                         include 'pages/hero/hero.php';
+                        break;
+
+                    // Portfolio Page
+                    case 'portfolio':
+                        include 'pages/portfolio/portfolio.php';
+                        break;
+
+                    // Contact Page
+                    case 'contact':
+                        include 'pages/contact/contact.php';
                         break;
                 }
                 ?>

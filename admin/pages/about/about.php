@@ -4,11 +4,11 @@
             <span class="page-icon"><i class="bi bi-table" aria-hidden="true"></i></span>
             <div>
                 <p class="eyebrow mb-1">Data</p>
-                <h1 class="h3 mb-1">Tables</h1>
-                <p class="text-muted mb-0">Use responsive, searchable tables for operational records.</p>
+                <h1 class="h3 mb-1">About</h1>
+                <p class="text-muted mb-0">Berisi data untuk halaman about personal profile</p>
             </div>
         </div>
-
+        <a class="btn btn-primary btn-md" href="index.php?page=about-tambah">Tambah Data</a>
     </div>
 
     <section class="panel">
